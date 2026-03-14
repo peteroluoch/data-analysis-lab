@@ -1,5 +1,10 @@
 # Data Analysis Lab
 
+![Python](https://img.shields.io/badge/Python-data-blue)
+![SQL](https://img.shields.io/badge/SQL-analysis-lightgrey)
+![Pandas](https://img.shields.io/badge/Pandas-data-blue)
+![Status](https://img.shields.io/badge/status-learning-yellow)
+
 Small experiments and notebooks exploring data analysis, SQL workflows, and dashboards.
 
 This repository is used to experiment with data analysis techniques, visualization tools, and exploratory data work.
